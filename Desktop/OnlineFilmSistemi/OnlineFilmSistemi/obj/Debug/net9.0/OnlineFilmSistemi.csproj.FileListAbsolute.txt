@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\bin\Debug\net9.0\OnlineFilmSistemi.exe
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\bin\Debug\net9.0\OnlineFilmSistemi.deps.json
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\bin\Debug\net9.0\OnlineFilmSistemi.runtimeconfig.json
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\bin\Debug\net9.0\OnlineFilmSistemi.dll
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\bin\Debug\net9.0\OnlineFilmSistemi.pdb
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\obj\Debug\net9.0\OnlineFilmSistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\obj\Debug\net9.0\OnlineFilmSistemi.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\obj\Debug\net9.0\OnlineFilmSistemi.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\obj\Debug\net9.0\OnlineFilmSistemi.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\obj\Debug\net9.0\OnlineFilmSistemi.dll
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\obj\Debug\net9.0\refint\OnlineFilmSistemi.dll
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\obj\Debug\net9.0\OnlineFilmSistemi.pdb
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\obj\Debug\net9.0\OnlineFilmSistemi.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\OnlineFilmSistemi\OnlineFilmSistemi\obj\Debug\net9.0\ref\OnlineFilmSistemi.dll
